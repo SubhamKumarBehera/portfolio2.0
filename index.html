@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Subham Kumar Behera | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- Particle Canvas -->
+<canvas id="particles"></canvas>
+
+<!-- Aurora Background -->
+<div class="aurora-wrap" aria-hidden="true">
+  <div class="aurora a1"></div>
+  <div class="aurora a2"></div>
+  <div class="aurora a3"></div>
+</div>
+
+<!-- Spotlight -->
+<div class="spotlight" id="spotlight"></div>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-trail" id="cursorTrail"></div>
+
+<!-- Nav -->
+<nav id="navbar">
+  <div class="nav-logo">SKB<span class="dot">.</span></div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+      <span class="theme-icon dark-icon">🌙</span>
+      <span class="theme-icon light-icon">☀️</span>
+      <div class="toggle-track"><div class="toggle-thumb"></div></div>
+    </button>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <div class="ai-avatar-wrapper">
+      <div class="ai-avatar">
+        <div class="avatar-ring ring1"></div>
+        <div class="avatar-ring ring2"></div>
+        <div class="avatar-ring ring3"></div>
+        <div class="avatar-core">
+          <div class="avatar-face">
+            <div class="avatar-eye left"></div>
+            <div class="avatar-eye right"></div>
+            <div class="avatar-mouth"></div>
+          </div>
+          <div class="avatar-circuit"></div>
+        </div>
+        <div class="orbit-dot d1"></div>
+        <div class="orbit-dot d2"></div>
+        <div class="orbit-dot d3"></div>
+      </div>
+    </div>
+    <div class="hero-text">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name glitch" data-text="Subham Kumar">Subham Kumar<br/><span class="name-highlight">Behera</span></h1>
+      <div class="typing-wrapper">
+        <span class="typing-prefix">I build </span>
+        <span class="typing-text" id="typingText"></span>
+        <span class="typing-cursor">|</span>
+      </div>
+      <p class="hero-sub">ECE Student · AI Enthusiast · Full-Stack Developer · Hardware Hacker</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary magnetic">View Projects <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-ghost magnetic">Let's Connect</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num counter" data-target="9">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num counter" data-target="8.6" data-decimal="1">0</span><span class="stat-label">CGPA</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num counter" data-target="6">0</span><span class="stat-label">Awards</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section about-section">
+  <div class="section-tag">// about_me</div>
+  <h2 class="section-title">Who Am I?</h2>
+  <div class="about-grid">
+    <div class="about-card glass-card reveal">
+      <div class="about-icon"><i class="fas fa-microchip"></i></div>
+      <h3>ECE Engineer</h3>
+      <p>Pursuing B.E in Electronics & Communication at Sri Eshwar College of Engineering (2024–2028) with a strong 8.6 CGPA.</p>
+    </div>
+    <div class="about-card glass-card reveal">
+      <div class="about-icon"><i class="fas fa-brain"></i></div>
+      <h3>AI Builder</h3>
+      <p>I build AI-powered platforms — from Edge ML models for food adulteration detection to AI-driven educational tools.</p>
+    </div>
+    <div class="about-card glass-card reveal">
+      <div class="about-icon"><i class="fas fa-code"></i></div>
+      <h3>Full-Stack Dev</h3>
+      <p>Comfortable with Flask, HTML, Tailwind CSS, JavaScript, and integrating APIs to build scalable web platforms.</p>
+    </div>
+    <div class="about-card glass-card reveal">
+      <div class="about-icon"><i class="fas fa-trophy"></i></div>
+      <h3>Achiever</h3>
+      <p>Multiple 1st place wins in hackathons, paper presentations, and case study events across top engineering colleges.</p>
+    </div>
+  </div>
+  <div class="education-timeline reveal">
+    <h3 class="timeline-title">Education</h3>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <span class="timeline-year">2024–2028</span>
+          <h4>B.E (ECE)</h4>
+          <p>Sri Eshwar College Of Engineering</p>
+          <span class="timeline-badge">8.6 CGPA</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <span class="timeline-year">2022–2024</span>
+          <h4>HSC</h4>
+          <p>Jayam Vidyalaya Matric Hr Sec School</p>
+          <span class="timeline-badge">96%</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content glass-card">
+          <span class="timeline-year">2021–2022</span>
+          <h4>SSLC</h4>
+          <p>Jayam Vidyalaya Matric Hr Sec School</p>
+          <span class="timeline-badge">95%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section projects-section">
+  <div class="section-tag">// my_projects</div>
+  <h2 class="section-title">What I've Built</h2>
+  <div class="projects-grid">
+
+    <div class="project-card glass-card reveal">
+      <div class="project-header">
+        <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+        <div class="project-links">
+          <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="project-tag-row"><span class="proj-tag">Flask</span><span class="proj-tag">AI</span><span class="proj-tag">YouTube API</span></div>
+      <h3>EduXire</h3>
+      <p>AI-powered educational platform filtering subject-relevant YouTube videos with video summarization, notes generation, and quiz creation. Built with Flask, Tailwind CSS & JavaScript.</p>
+      <div class="project-award"><i class="fas fa-medal"></i> 1st Place — Interofest 2k25 & Create-a-thon</div>
+    </div>
+
+    <div class="project-card glass-card reveal featured">
+      <div class="featured-badge">Featured</div>
+      <div class="project-header">
+        <div class="project-icon"><i class="fas fa-flask"></i></div>
+        <div class="project-links">
+          <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="project-tag-row"><span class="proj-tag">ESP32</span><span class="proj-tag">Raspberry Pi</span><span class="proj-tag">Edge ML</span><span class="proj-tag">Firebase</span></div>
+      <h3>OmniSense Edge AI</h3>
+      <p>Portable handheld diagnostic platform using multimodal sensor fusion (AS7343 + BME688) to detect food adulteration offline. Proprietary dataset for Aflatoxin & synthetic dye detection with Firebase telemetry dashboard.</p>
+      <div class="project-award"><i class="fas fa-medal"></i> Top 50 — CIH 2026 & HackFusion 2026</div>
+    </div>
+
+    <div class="project-card glass-card reveal">
+      <div class="project-header">
+        <div class="project-icon"><i class="fas fa-seedling"></i></div>
+        <div class="project-links">
+          <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+      <div class="project-tag-row"><span class="proj-tag">HTML</span><span class="proj-tag">CSS</span><span class="proj-tag">JavaScript</span></div>
+      <h3>Agroots</h3>
+      <p>E-commerce platform connecting consumers with small-scale farmers for organic, farm-fresh products. Empowers underprivileged communities through direct digital access.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section skills-section">
+  <div class="section-tag">// tech_stack</div>
+  <h2 class="section-title">Skills & Tools</h2>
+  <div class="skills-container reveal">
+    <div class="skill-category glass-card">
+      <h3><i class="fas fa-code"></i> Languages</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">C</span>
+        <span class="skill-pill">Python</span>
+        <span class="skill-pill">Java</span>
+      </div>
+    </div>
+    <div class="skill-category glass-card">
+      <h3><i class="fas fa-tools"></i> Tools & Platforms</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">VS Code</span>
+        <span class="skill-pill">Arduino IDE</span>
+        <span class="skill-pill">Figma</span>
+        <span class="skill-pill">FlutterFlow</span>
+        <span class="skill-pill">Canva</span>
+        <span class="skill-pill">MATLAB</span>
+      </div>
+    </div>
+    <div class="skill-category glass-card">
+      <h3><i class="fas fa-layer-group"></i> Frameworks & Tech</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">Flask</span>
+        <span class="skill-pill">Tailwind CSS</span>
+        <span class="skill-pill">JavaScript</span>
+        <span class="skill-pill">Firebase</span>
+        <span class="skill-pill">Edge ML</span>
+        <span class="skill-pill">YouTube API</span>
+      </div>
+    </div>
+    <div class="skill-category glass-card">
+      <h3><i class="fas fa-microchip"></i> Hardware</h3>
+      <div class="skill-pills">
+        <span class="skill-pill">ESP32</span>
+        <span class="skill-pill">Raspberry Pi</span>
+        <span class="skill-pill">AS7343</span>
+        <span class="skill-pill">BME688</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="certs-section reveal">
+    <h3 class="timeline-title">Certifications</h3>
+    <div class="certs-grid">
+      <div class="cert-card glass-card">
+        <i class="fas fa-certificate"></i>
+        <div>
+          <h4>Embedded Systems</h4>
+          <span>Training & Internship · Corizo</span>
+        </div>
+      </div>
+      <div class="cert-card glass-card">
+        <i class="fas fa-certificate"></i>
+        <div>
+          <h4>Introduction to AI</h4>
+          <span>HP</span>
+        </div>
+      </div>
+      <div class="cert-card glass-card">
+        <i class="fas fa-certificate"></i>
+        <div>
+          <h4>C Programming</h4>
+          <span>Spoken Tutorial · IIT Bombay</span>
+        </div>
+      </div>
+      <div class="cert-card glass-card">
+        <i class="fas fa-certificate"></i>
+        <div>
+          <h4>C++ Programming</h4>
+          <span>Spoken Tutorial · IIT Bombay</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements" class="section achievements-section">
+  <div class="section-tag">// achievements</div>
+  <h2 class="section-title">Hall of Fame</h2>
+  <div class="achievements-grid">
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank gold">1st</div>
+      <div class="ach-info">
+        <h4>Paper Presentation — EduXire</h4>
+        <p>Interofest 2k25</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank silver">2nd</div>
+      <div class="ach-info">
+        <h4>Self-E Hackathon</h4>
+        <p>Sri Eshwar College of Engineering</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank gold">1st</div>
+      <div class="ach-info">
+        <h4>Create-a-thon</h4>
+        <p>Sri Eshwar College of Engineering</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank bronze">3rd</div>
+      <div class="ach-info">
+        <h4>Paper Presentation — EduXire</h4>
+        <p>Kongu Engineering College</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank gold">1st</div>
+      <div class="ach-info">
+        <h4>Case Study — ChatGPT vs DeepSeek</h4>
+        <p>Mirai Event · Sri Eshwar College</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank gold">1st</div>
+      <div class="ach-info">
+        <h4>Freshathon — Best First Year</h4>
+        <p>Sri Eshwar College of Engineering</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank special">Top 50</div>
+      <div class="ach-info">
+        <h4>CIH 2026 Finalist</h4>
+        <p>Rathinam Global University × AIC RAISE</p>
+      </div>
+    </div>
+    <div class="ach-card glass-card reveal">
+      <div class="ach-rank special">Top 50</div>
+      <div class="ach-info">
+        <h4>HackFusion 2026 Finalist</h4>
+        <p>VET IAS Erode × Startup TN</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact-section">
+  <div class="section-tag">// contact_me</div>
+  <h2 class="section-title">Let's Build Together</h2>
+  <p class="contact-sub">Open to collaborations, internships, and exciting projects.</p>
+  <div class="contact-cards reveal">
+    <a href="tel:8778609310" class="contact-card glass-card">
+      <i class="fas fa-phone"></i>
+      <span>8778609310</span>
+    </a>
+    <a href="mailto:subhamkumarbehera.2024ece@sece.ac.in" class="contact-card glass-card">
+      <i class="fas fa-envelope"></i>
+      <span>subhamkumarbehera.2024ece@sece.ac.in</span>
+    </a>
+    <a href="https://www.linkedin.com/in/subhamkumarbehera2703/" target="_blank" class="contact-card glass-card">
+      <i class="fab fa-linkedin"></i>
+      <span>LinkedIn Profile</span>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>Designed & Built by <span class="footer-name">Subham Kumar Behera</span></p>
+  <p class="footer-sub">ECE '28 · Sri Eshwar College of Engineering</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
